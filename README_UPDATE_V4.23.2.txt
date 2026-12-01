@@ -1,4 +1,4 @@
-MY FINANCIAL LIFE — UPDATE V4.23.2
+MY FINANCIAL LIFE — UPDATE V4.23.3
 Fitur: pembayaran tagihan/transaksi rutin dan ringkasan riwayat 3 terbaru
 
 PERUBAHAN
